@@ -1,0 +1,44 @@
+
+.header{
+    font-size: 30px;
+}
+.poetry {
+    font-size: 20px;
+    color: #8989af;
+}
+.interval {
+    height: 20px;
+    background: #8989af;
+}
+.appreciation {
+    height: 240px;
+    background: #b16262;
+    color: #fad7ed;
+    font-size: 20px;
+}
+
+.famous {
+    font-size: 25px;
+    color: #ac4887;
+    background: #e0e0e0;
+}
+.thinking {
+    font-size: 18px;
+    color: #4c2940;
+    background: #8585e8;
+}
+.img1 {
+    width: 200px;
+    height: 220px;
+
+}
+.img2 {
+    width: 200px;
+    height: 220px;
+
+}
+.img3 {
+    width: 200px;
+    height: 220px;
+
+}

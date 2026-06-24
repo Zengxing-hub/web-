@@ -1,0 +1,44 @@
+/* 容器样式 */
+.grid-container {
+    width: 600px;
+    height: 700px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* 图片项样式 */
+.grid-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    transition: transform 0.2s ease;
+    cursor: pointer;
+}
+
+/* 图片样式 */
+.grid-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: inherit;
+}
+
+/* 悬停效果 */
+.grid-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+/* 响应式适配 */
+@media (max-width: 768px) {
+    .grid-container {
+        width: 90%;
+        height: auto;
+    }
+}

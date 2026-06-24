@@ -1,0 +1,64 @@
+#main {
+    width: 800px;
+    height: 800px;
+}
+.name {
+    width: 800px;
+    height: 100px;
+    background-color: #fad7ed;
+    font-size: 52px;
+    text-align: center;
+    color: gray;
+}
+#header {
+    width: 800px;
+    height: 54px;
+    background: #66cf86;
+}
+.img1 {
+    width: 50px;
+    height:50px;
+    position: relative;
+    top: 10px;
+}
+.nav {
+    background: url("/images/important/tree.png") no-repeat;
+    width: 100px;
+    list-style: none;
+    float: left;
+    font-size: 18px;
+    background-size: 30px 30px;
+    padding-left: 30px;
+    cursor: pointer;
+}
+.left2 {
+    width: 50px;
+    height: 600px;
+    background: #e6ccdd;
+    float: left;
+}
+#left {
+    width: 50px;
+    height: 600px;
+    background: #e6ccdd;
+    float: left;
+    writing-mode: vertical-lr;
+    font-size: 30px;
+}
+#content-frame {
+    width: 700px;
+    height: 600px;
+    background: #d6edc2;
+    float: left;
+    display: inline;
+    border: none;
+}
+#foot {
+    clear: left;
+    width: 800px;
+    height: 100px;
+    background: #8989af;
+    font-size: 20px;
+    color: #574b4b;
+    text-indent: 2em;
+}

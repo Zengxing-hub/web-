@@ -1,0 +1,72 @@
+#main {
+    width: 800px;
+    height: 800px;
+    background: #e1ba62;
+}
+.top {
+    width: 800px;
+    height: 100px;
+    background-color: #d5b780;
+    color: #fff;
+    text-align: center;
+    font-size: 60px;
+}
+.left {
+    width: 100px;
+    height: 650px;
+    background-color: #592424;
+    color: white;
+    float: left;
+    position:relative;
+    writing-mode: vertical-rl; /* 垂直方向从右到左 */
+    text-orientation: upright; /* 字符直立 */
+    line-height: 1.5;
+    font-size: 30px/* 调整行间距 */
+}
+.mid {
+    width: 700px;
+    height: 650px;
+    background-color: #efd59b;
+    color: #fff;
+
+}
+.bottom {
+    width: 800px;
+    height: 50px;
+    background-color: #cfb57d;
+    color: #fff;
+}
+.img1 {
+    width: 280px;
+    height: 280px;
+}
+.img2 {
+    width: 200px;
+    height: 200px;
+    position: relative;
+    /*top: -240px;*/
+    /*left: -240px;*/
+
+}
+.img3 {
+    width: 200px;
+    height: 200px;
+    position: relative;
+    top: 160px;
+}
+.img4 {
+    width: 200px;
+    height: 200px;
+    position: relative;
+    top: 160px;
+    left: 160px;
+
+}
+.fontMid {
+    width: 600px;
+    height: 600px;
+    font-size: 26px;
+    position: absolute;
+    left: 120px;
+    text-indent: 2em; /* 2em ≈ 2个中文字符宽度 */
+}
